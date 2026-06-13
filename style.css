@@ -1,0 +1,15 @@
+/* Pink background for dashboard */
+.dashboard {
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f);
+    min-height: 100vh;
+}
+
+.dashboard h2 {
+    text-align: center;
+    color: #e63946;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
